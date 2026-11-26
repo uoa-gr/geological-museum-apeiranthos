@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Γεωλογικό Μουσείο Απεράθου | ΕΚΠΑ</title>
-<meta name="description" content="Η συλλογή, οι εκθεσιακοί χώροι και οι δράσεις του Γεωλογικού Μουσείου Απεράθου στη Νάξο, υπό την επιστημονική διεύθυνση της Καθηγήτριας Νίκης Ευελπίδου (ΕΚΠΑ).">
+<meta name="description" content="Η συλλογή, οι εκθεσιακοί χώροι και οι δράσεις του Γεωλογικού Μουσείου Απεράθου στη Νάξο, υπό την επιστημονική ευθύνη της Καθηγήτριας Νίκης Ευελπίδου (ΕΚΠΑ).">
 <link rel="canonical" href="https://nkua.cloud/geological-museum-apeiranthos/">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon.png?v=987a746be8cd">
 <meta name="theme-color" content="#F7F5F0">
@@ -13,7 +13,7 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Εθνικό και Καποδιστριακό Πανεπιστήμιο Αθηνών">
 <meta property="og:title" content="Γεωλογικό Μουσείο Απεράθου στη Νάξο">
-<meta property="og:description" content="Η συλλογή, οι εκθεσιακοί χώροι και οι δράσεις του μουσείου, υπό την επιστημονική διεύθυνση της Καθηγήτριας Νίκης Ευελπίδου (ΕΚΠΑ).">
+<meta property="og:description" content="Η συλλογή, οι εκθεσιακοί χώροι και οι δράσεις του μουσείου, υπό την επιστημονική ευθύνη της Καθηγήτριας Νίκης Ευελπίδου (ΕΚΠΑ).">
 <meta property="og:url" content="https://nkua.cloud/geological-museum-apeiranthos/">
 <meta property="og:image" content="https://nkua.cloud/geological-museum-apeiranthos/social-preview.jpg?v=11891bf9b8f9">
 <meta property="og:image:secure_url" content="https://nkua.cloud/geological-museum-apeiranthos/social-preview.jpg?v=11891bf9b8f9">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="Εξωτερική άποψη του Πολιτιστικού Κέντρου Απεράθου στη Νάξο">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Γεωλογικό Μουσείο Απεράθου στη Νάξο">
-<meta name="twitter:description" content="Η συλλογή, οι εκθεσιακοί χώροι και οι δράσεις του μουσείου, υπό την επιστημονική διεύθυνση της Καθηγήτριας Νίκης Ευελπίδου (ΕΚΠΑ).">
+<meta name="twitter:description" content="Η συλλογή, οι εκθεσιακοί χώροι και οι δράσεις του μουσείου, υπό την επιστημονική ευθύνη της Καθηγήτριας Νίκης Ευελπίδου (ΕΚΠΑ).">
 <meta name="twitter:image" content="https://nkua.cloud/geological-museum-apeiranthos/social-preview.jpg?v=11891bf9b8f9">
 <meta name="twitter:image:alt" content="Εξωτερική άποψη του Πολιτιστικού Κέντρου Απεράθου στη Νάξο">
 <link rel="preload" href="media/thumb/interior-mineral-exhibition-hall.webp?v=d96aa315a031" as="image" imagesrcset="media/thumb/interior-mineral-exhibition-hall.webp?v=d96aa315a031 800w, media/interior-mineral-exhibition-hall.webp?v=ed9cbcf9471e 1448w" imagesizes="100vw" fetchpriority="high">
@@ -76,10 +76,10 @@
   .lang button{font-family:inherit; font-size:11.5px; letter-spacing:.08em; line-height:1;
     border:0; background:transparent; color:inherit; padding:6px 10px; border-radius:999px; cursor:pointer; opacity:.7}
   .lang button.on{opacity:1; background:currentColor}
-  .lang button.on span{color:var(--paper); mix-blend-mode:normal}
+  .lang button.on span{color:var(--dark); mix-blend-mode:normal}
   .bar.solid .lang button.on span{color:var(--paper)}
   .lang button span{pointer-events:none}
-  /* burger button — hidden on desktop */
+  /* burger button: hidden on desktop */
   .burger{display:none; width:34px; height:34px; padding:8px 5px; border:0; background:none;
     cursor:pointer; color:inherit; margin-left:auto}
   .burger span{display:block; height:1.5px; background:currentColor; border-radius:1px;
@@ -306,6 +306,12 @@
   .ev p{font-size:15px; color:#2E3438}
   .ev h3 a{text-decoration:none}
   .ev h3 a:hover{color:var(--petrol); text-decoration:underline; text-underline-offset:4px}
+  .ev-hero{height:74svh; min-height:440px}
+  .ev.has-img{grid-template-columns:minmax(110px,150px) 1fr 156px}
+  .ev .thumb{display:block; align-self:start; margin-top:4px; aspect-ratio:4/3; overflow:hidden; background:var(--dark)}
+  .ev .thumb img{transition:transform 1s cubic-bezier(.22,.61,.36,1)}
+  .ev .thumb:hover img{transform:scale(1.04)}
+  @media (prefers-reduced-motion:reduce){ .ev .thumb img{transition:none} .ev .thumb:hover img{transform:none} }
   #ev-archive{padding-bottom:130px}
   .evd{max-width:760px; margin:0 auto; padding:150px 32px 120px}
   .evd .back{font-size:14px; display:inline-block; margin-bottom:38px}
@@ -318,7 +324,8 @@
   .evd .press{margin-top:40px; border-top:1px solid var(--hair); padding-top:20px}
   .evd .press .plabel{font-size:12px; letter-spacing:.26em; color:var(--petrol); margin-bottom:12px}
   .evd .press a{display:inline-block; margin:0 20px 8px 0; font-size:14.5px}
-  @media (max-width:640px){ .ev{grid-template-columns:1fr; gap:6px} .ev-head{padding:120px 20px 30px}
+  @media (max-width:640px){ .ev,.ev.has-img{grid-template-columns:1fr; gap:6px} .ev-head{padding:120px 20px 30px}
+    .ev .thumb{order:-1; margin:0 0 10px; aspect-ratio:3/2}
     .ev-year,.ev-list{padding-left:20px; padding-right:20px} .evd{padding:120px 20px 90px} }
 
   /* ---------- specimen band (dark) ---------- */
@@ -432,8 +439,8 @@
       <h1 data-el="Γεωλογικό Μουσείο Απεράθου" data-en="Geological Museum of Apeiranthos">Γεωλογικό Μουσείο Απεράθου</h1>
       <p class="sub" data-el="GEOLOGICAL MUSEUM OF APEIRANTHOS" data-en="ΓΕΩΛΟΓΙΚΟ ΜΟΥΣΕΙΟ ΑΠΕΡΑΘΟΥ">GEOLOGICAL MUSEUM OF APEIRANTHOS</p>
       <p class="director"
-         data-el="Υπό την επιστημονική διεύθυνση της Καθηγήτριας Νίκης Ευελπίδου · ΕΚΠΑ"
-         data-en="Under the scientific direction of Professor Niki Evelpidou · NKUA">Υπό την επιστημονική διεύθυνση της Καθηγήτριας Νίκης Ευελπίδου · ΕΚΠΑ</p>
+         data-el="Υπό την επιστημονική ευθύνη της Καθηγήτριας Νίκης Ευελπίδου · ΕΚΠΑ"
+         data-en="Under the scientific responsibility of Professor Niki Evelpidou · NKUA">Υπό την επιστημονική ευθύνη της Καθηγήτριας Νίκης Ευελπίδου · ΕΚΠΑ</p>
     </div>
     <div class="dots" role="tablist" aria-label="Εικόνες προβολής"></div>
   </section>
@@ -773,15 +780,34 @@
 <!-- ════════ EVENTS ════════ -->
 <main id="page-events" hidden>
 <div id="ev-archive">
-  <header class="ev-head fade">
-    <p class="eyebrow" data-el="ΑΠΟ ΤΟ 2023 ΕΩΣ ΣΗΜΕΡΑ" data-en="FROM 2023 TO TODAY">ΑΠΟ ΤΟ 2023 ΕΩΣ ΣΗΜΕΡΑ</p>
-    <h1 data-el="Εκδηλώσεις" data-en="Events">Εκδηλώσεις</h1>
-    <p data-el="Οι δράσεις του μουσείου στη νέα του εποχή, από το 2023 έως σήμερα."
-       data-en="The museum’s programmes and events in its new era, from 2023 to today.">Οι δράσεις του μουσείου στη νέα του εποχή, από το 2023 έως σήμερα.</p>
+  <header class="hero ev-hero" id="ev-carousel">
+    <div class="slides" aria-hidden="true">
+      <div class="slide on"><img src="media/thumb/photos/denuchange-2026-museum-visit.webp?v=77505cec5d72" srcset="media/thumb/photos/denuchange-2026-museum-visit.webp?v=77505cec5d72 800w, media/photos/denuchange-2026-museum-visit.webp?v=8053a82ad5f3 1600w" sizes="100vw" width="1600" height="900" style="object-position:50% 42%" alt="" loading="lazy" decoding="async"></div>
+      <div class="slide"><img data-src="media/thumb/photos/guided-tour-2023-01.webp?v=249c10c57158" data-srcset="media/thumb/photos/guided-tour-2023-01.webp?v=249c10c57158 800w, media/photos/guided-tour-2023-01.webp?v=26a610a09e5a 1600w" data-sizes="100vw" width="1600" height="720" alt=""></div>
+      <div class="slide"><img data-src="media/thumb/photos/museum-day-2025-01.webp?v=5a00ddb954dd" data-srcset="media/thumb/photos/museum-day-2025-01.webp?v=5a00ddb954dd 800w, media/photos/museum-day-2025-01.webp?v=ecfc8cdb29e7 1600w" data-sizes="100vw" width="1600" height="1260" style="object-position:50% 40%" alt=""></div>
+      <div class="slide"><img data-src="media/thumb/photos/environment-day-2026-02.webp?v=bcb90b155b54" data-srcset="media/thumb/photos/environment-day-2026-02.webp?v=bcb90b155b54 800w, media/photos/environment-day-2026-02.webp?v=32a4a928ee6d 1600w" data-sizes="100vw" width="1600" height="1180" style="object-position:50% 58%" alt=""></div>
+      <div class="slide"><img data-src="media/thumb/photos/museum-day-2025-02.webp?v=083d597066e9" data-srcset="media/thumb/photos/museum-day-2025-02.webp?v=083d597066e9 800w, media/photos/museum-day-2025-02.webp?v=d91c77c9cb00 1600w" data-sizes="100vw" width="1600" height="1200" style="object-position:50% 42%" alt=""></div>
+    </div>
+    <div class="hero-text">
+      <p class="eyebrow" data-el="ΑΠΟ ΤΟ 2023 ΕΩΣ ΣΗΜΕΡΑ" data-en="FROM 2023 TO TODAY">ΑΠΟ ΤΟ 2023 ΕΩΣ ΣΗΜΕΡΑ</p>
+      <h1 data-el="Εκδηλώσεις" data-en="Events">Εκδηλώσεις</h1>
+      <p class="sub" data-el="Οι δράσεις του μουσείου στη νέα του εποχή, από το 2023 έως σήμερα."
+         data-en="The museum’s programmes and events in its new era, from 2023 to today.">Οι δράσεις του μουσείου στη νέα του εποχή, από το 2023 έως σήμερα.</p>
+    </div>
+    <div class="dots"></div>
   </header>
 
   <div class="ev-year"><h2>2026</h2></div>
   <div class="ev-list">
+    <article class="ev has-img">
+      <span class="date" data-el="5 – 9 Οκτωβρίου 2026" data-en="5–9 October 2026">5 – 9 Οκτωβρίου 2026</span>
+      <div>
+        <h3><a href="#/events/denuchange-2026">IAG DENUCHANGE Workshop</a></h3>
+        <p data-el="Οι συμμετέχοντες του 5th International Workshop της ομάδας εργασίας DENUCHANGE της IAG επισκέφθηκαν το μουσείο στις 8 Οκτωβρίου."
+           data-en="Participants of the 5th International Workshop of the IAG DENUCHANGE Working Group visited the museum on 8 October.">Οι συμμετέχοντες του 5th International Workshop της ομάδας εργασίας DENUCHANGE της IAG επισκέφθηκαν το μουσείο στις 8 Οκτωβρίου.</p>
+      </div>
+      <a class="thumb" href="#/events/denuchange-2026" tabindex="-1" aria-hidden="true"><img src="media/thumb/photos/denuchange-2026-museum-visit.webp?v=77505cec5d72" alt="" loading="lazy" decoding="async"></a>
+    </article>
     <article class="ev">
       <span class="date" data-el="29 Ιουνίου – 3 Ιουλίου 2026" data-en="29 June – 3 July 2026">29 Ιουνίου – 3 Ιουλίου 2026</span>
       <div>
@@ -790,21 +816,23 @@
            data-en="The opening session of the European intensive programme on climate change and coastal landscapes was held at the museum.">Η εναρκτήρια συνεδρία του ευρωπαϊκού εντατικού προγράμματος για την κλιματική αλλαγή και τα παράκτια τοπία πραγματοποιήθηκε στο μουσείο.</p>
       </div>
     </article>
-    <article class="ev">
+    <article class="ev has-img">
       <span class="date" data-el="1 – 2 Ιουνίου 2026" data-en="1–2 June 2026">1 – 2 Ιουνίου 2026</span>
       <div>
         <h3><a href="#/events/env-2026" data-el="Παγκόσμια Ημέρα Περιβάλλοντος" data-en="World Environment Day">Παγκόσμια Ημέρα Περιβάλλοντος</a></h3>
         <p data-el="Ξεναγήσεις, iSandbox και εικονική περιήγηση στον κόσμο των σπηλαίων· τη δεύτερη ημέρα, οργανωμένες σχολικές επισκέψεις."
            data-en="Guided tours, the iSandbox and a virtual journey into the world of caves; organised school visits on the second day.">Ξεναγήσεις, iSandbox και εικονική περιήγηση στον κόσμο των σπηλαίων· τη δεύτερη ημέρα, οργανωμένες σχολικές επισκέψεις.</p>
       </div>
+      <a class="thumb" href="#/events/env-2026" tabindex="-1" aria-hidden="true"><img src="media/thumb/photos/environment-day-2026-02.webp?v=bcb90b155b54" alt="" loading="lazy" decoding="async"></a>
     </article>
-    <article class="ev">
+    <article class="ev has-img">
       <span class="date" data-el="17 – 18 Μαΐου 2026" data-en="17–18 May 2026">17 – 18 Μαΐου 2026</span>
       <div>
         <h3><a href="#/events/imd-2026" data-el="Διεθνής Ημέρα Μουσείων" data-en="International Museum Day">Διεθνής Ημέρα Μουσείων</a></h3>
         <p data-el="Διήμερο με εικονική περιήγηση στα σμυριδωρυχεία, iSandbox και θεατρική αφήγηση του παραμυθιού «Πού πήγε η Άνοιξη;»."
            data-en="Two days with a virtual tour of the emery mines, the iSandbox, and a staged telling of the tale ‘Where did Spring go?’.">Διήμερο με εικονική περιήγηση στα σμυριδωρυχεία, iSandbox και θεατρική αφήγηση του παραμυθιού «Πού πήγε η Άνοιξη;».</p>
       </div>
+      <a class="thumb" href="#/events/imd-2026" tabindex="-1" aria-hidden="true"><img src="media/thumb/vr-tour-naxos-hall.webp?v=f8bf50fc4108" style="object-position:50% 85%" alt="" loading="lazy" decoding="async"></a>
     </article>
   </div>
 
@@ -818,29 +846,32 @@
            data-en="An exploration game for all ages at the Naxos lagoon, by the museum and NKUA.">Παιχνίδι εξερεύνησης για όλες τις ηλικίες στη λιμνοθάλασσα της Νάξου, από το μουσείο και το ΕΚΠΑ.</p>
       </div>
     </article>
-    <article class="ev">
+    <article class="ev has-img">
       <span class="date" data-el="4 – 5 Ιουνίου 2025" data-en="4–5 June 2025">4 – 5 Ιουνίου 2025</span>
       <div>
         <h3><a href="#/events/env-2025" data-el="Παγκόσμια Ημέρα Περιβάλλοντος" data-en="World Environment Day">Παγκόσμια Ημέρα Περιβάλλοντος</a></h3>
         <p data-el="Εργαστήρια στην αμμοδόχο, κατασκευή απολιθωμάτων και γεωλογικά παραμύθια."
            data-en="Sandbox workshops, fossil-making and geology storytelling.">Εργαστήρια στην αμμοδόχο, κατασκευή απολιθωμάτων και γεωλογικά παραμύθια.</p>
       </div>
+      <a class="thumb" href="#/events/env-2025" tabindex="-1" aria-hidden="true"><img src="media/thumb/env2025-vr-headset-children.webp?v=ac52d0a2cec7" style="object-position:50% 75%" alt="" loading="lazy" decoding="async"></a>
     </article>
-    <article class="ev">
+    <article class="ev has-img">
       <span class="date" data-el="18 Μαΐου 2025" data-en="18 May 2025">18 Μαΐου 2025</span>
       <div>
         <h3><a href="#/events/imd-2025" data-el="Διεθνής Ημέρα Μουσείων" data-en="International Museum Day">Διεθνής Ημέρα Μουσείων</a></h3>
         <p data-el="Πρώτη δημόσια παρουσίαση της διαδραστικής αμμοδόχου· εργαστήρι γλυπτικής σε μάρμαρο και εικονική επίσκεψη στα σμυριδωρυχεία."
            data-en="First public demonstration of the interactive sandbox; a marble-carving workshop and a virtual visit to the emery mines.">Πρώτη δημόσια παρουσίαση της διαδραστικής αμμοδόχου· εργαστήρι γλυπτικής σε μάρμαρο και εικονική επίσκεψη στα σμυριδωρυχεία.</p>
       </div>
+      <a class="thumb" href="#/events/imd-2025" tabindex="-1" aria-hidden="true"><img src="media/thumb/photos/museum-day-2025-01.webp?v=5a00ddb954dd" alt="" loading="lazy" decoding="async"></a>
     </article>
-    <article class="ev">
+    <article class="ev has-img">
       <span class="date" data-el="14 Μαΐου 2025" data-en="14 May 2025">14 Μαΐου 2025</span>
       <div>
         <h3><a href="#/events/isandbox-2025" data-el="Το iSandbox έρχεται στο μουσείο" data-en="The iSandbox arrives at the museum">Το iSandbox έρχεται στο μουσείο</a></h3>
         <p data-el="Το μουσείο αποκτά διαδραστική αμμοδόχο επαυξημένης πραγματικότητας, με χρηματοδότηση του Υπουργείου Πολιτισμού."
            data-en="The museum acquires an augmented-reality interactive sandbox, funded by the Ministry of Culture.">Το μουσείο αποκτά διαδραστική αμμοδόχο επαυξημένης πραγματικότητας, με χρηματοδότηση του Υπουργείου Πολιτισμού.</p>
       </div>
+      <a class="thumb" href="#/events/isandbox-2025" tabindex="-1" aria-hidden="true"><img src="media/thumb/ar-sandbox-school-visit-kids-colorful.webp?v=48b8c8f3aafb" alt="" loading="lazy" decoding="async"></a>
     </article>
     <article class="ev">
       <span class="date" data-el="Φεβρουάριος – Μάρτιος 2025" data-en="February – March 2025">Φεβρουάριος – Μάρτιος 2025</span>
@@ -978,7 +1009,7 @@
       <span data-el="Facebook" data-en="Facebook">Facebook</span>
     </a>
   </div>
-  <p class="visits" aria-live="polite"><span data-el="Καταγεγραμμένες επισκέψεις σελίδας" data-en="Recorded page visits">Καταγεγραμμένες επισκέψεις σελίδας</span> <strong data-visit-count>—</strong></p>
+  <p class="visits" aria-live="polite"><span data-el="Καταγεγραμμένες επισκέψεις σελίδας" data-en="Recorded page visits">Καταγεγραμμένες επισκέψεις σελίδας</span> <strong data-visit-count>…</strong></p>
 </footer>
 
 <script>
@@ -1054,7 +1085,8 @@
   function onScroll(){
     var overHero = !pages.home.hidden && scrollY < innerHeight * 0.7;
     var overGalTitle = !pages.gallery.hidden && scrollY < innerHeight * 0.6;
-    bar.classList.toggle('solid', !(overHero || overGalTitle));
+    var overEvHero = !pages.events.hidden && !evArchive.hidden && scrollY < innerHeight * 0.5;
+    bar.classList.toggle('solid', !(overHero || overGalTitle || overEvHero));
   }
   addEventListener('scroll', onScroll, {passive:true});
 
@@ -1065,8 +1097,9 @@
   document.querySelectorAll('.fade, .cine').forEach(function(el){ io.observe(el); });
 
   /* ---------- hero carousel ---------- */
-  var slides = [].slice.call(document.querySelectorAll('.slide'));
-  var dotsWrap = document.querySelector('.dots');
+  function carousel(root){
+  var slides = [].slice.call(root.querySelectorAll('.slide'));
+  var dotsWrap = root.querySelector('.dots');
   var cur = 0, timer = null, requestId = 0, HOLD = 7000;
   slides.forEach(function(_, i){
     var b = document.createElement('button');
@@ -1098,15 +1131,17 @@
     if (img.complete && img.naturalWidth) activate();
     else img.addEventListener('load', activate, {once:true});
   }
-  function next(){ show((cur + 1) % slides.length); }
+  function next(){ if (root.offsetParent) show((cur + 1) % slides.length); }
   function restart(){ if (timer) clearInterval(timer); if (!reduced) timer = setInterval(next, HOLD); }
-  var hero = document.getElementById('carousel');
   if (!reduced){
     restart();
     document.addEventListener('visibilitychange', function(){
       if (document.hidden){ if (timer) clearInterval(timer); timer = null; } else restart();
     });
   }
+  }
+  carousel(document.getElementById('carousel'));
+  carousel(document.getElementById('ev-carousel'));
 
   /* ---------- gallery lightbox ---------- */
   var lens = document.querySelector('dialog.lens');
@@ -1264,22 +1299,29 @@
 
   /* ---------- event detail pages ---------- */
   var DETAILS = {
+    'denuchange-2026': { date:{el:'5 – 9 Οκτωβρίου 2026',en:'5–9 October 2026'}, title:{el:'IAG DENUCHANGE Workshop',en:'IAG DENUCHANGE Workshop'},
+      body:[{el:'Το «5th International Workshop of the IAG Working Group on Denudation and Environmental Changes in Different Morphoclimatic Zones» πραγματοποιήθηκε στη Νάξο: δύο ημέρες παρουσιάσεων και συζητήσεων και διήμερη εκδρομή πεδίου.',en:'The 5th International Workshop of the IAG Working Group on Denudation and Environmental Changes in Different Morphoclimatic Zones took place on Naxos: two days of presentations and discussions, followed by a two-day field excursion.'},
+            {el:'Την Πέμπτη 8 Οκτωβρίου, πρώτη ημέρα της εκδρομής πεδίου, οι συμμετέχοντες επισκέφθηκαν το μουσείο στην Απείρανθο.',en:'On Thursday 8 October, the first day of the field excursion, the participants visited the museum in Apeiranthos.'},
+            {el:'Συνδιοργάνωση: ΕΚΠΑ, Laguna Coast Foundation, International Association of Geomorphologists (IAG) και οι ομάδες εργασίας της IAG «DENUCHANGE» και «Virtual Trips in Geomorphology». Με την υποστήριξη του Δήμου Νάξου και Μικρών Κυκλάδων.',en:'Co-organised with NKUA, the Laguna Coast Foundation, the International Association of Geomorphologists (IAG) and the IAG Working Groups ‘DENUCHANGE’ and ‘Virtual Trips in Geomorphology’. Supported by the Municipality of Naxos and Small Cyclades.'}],
+      imgs:[{src:'media/photos/denuchange-2026-museum-visit.webp?v=8053a82ad5f3', cap:{el:'Οι συμμετέχοντες στο μουσείο, 8 Οκτωβρίου 2026.',en:'Workshop participants at the museum, 8 October 2026.'}}],
+      site:['denuchange.vercel.app','https://denuchange.vercel.app/'] },
     'civis-2026': { date:{el:'29 Ιουνίου – 3 Ιουλίου 2026',en:'29 June – 3 July 2026'}, title:{el:'Έναρξη του προγράμματος CIVIS στο μουσείο',en:'CIVIS programme opens at the museum'},
       body:[{el:'Το ευρωπαϊκό εντατικό πρόγραμμα «Climate change and coastal landscape evolution in the Mediterranean context» πραγματοποιήθηκε σε Νάξο, Κουφονήσια και ανατολική Πάρο, με σαράντα περίπου συμμετέχοντες από πέντε πανεπιστήμια.',en:'The European intensive programme ‘Climate change and coastal landscape evolution in the Mediterranean context’ took place on Naxos, Koufonisia and eastern Paros, with some forty participants from five universities.'},
             {el:'Η εναρκτήρια συνεδρία φιλοξενήθηκε στο μουσείο· την έναρξη κήρυξαν οι αντιδήμαρχοι Φώτης Μαυρομάτης και Βασίλης Φλεριανός.',en:'The opening session was hosted at the museum; deputy mayors Fotis Mavromatis and Vasilis Flerianos declared the programme open.'}],
       press:[['Cyclades24','https://cyclades24.gr/2026/06/to-panepistimio-athinon-ekpa-kai-i-evropaiki-panepistimiaki-symmachia-civis-stin-naxo/'],['Naxos Times','https://naxostimes.gr/naxos/237304/naxos-oloklirothike-me-epitychia-to-diethnes-programma-civis-bip-gia-tin-klimatiki-allagi-kai-tis-aktes-tis-mesogeiou/']] },
     'env-2026': { date:{el:'1 – 2 Ιουνίου 2026',en:'1–2 June 2026'}, title:{el:'Παγκόσμια Ημέρα Περιβάλλοντος',en:'World Environment Day'},
-      body:[{el:'Διήμερο με ξεναγήσεις, εργαστήρια στο iSandbox και εικονική περιήγηση στην καρστική γεωμορφολογία — από τα σπήλαια ώς την κλιματική αλλαγή. Τη δεύτερη ημέρα το μουσείο υποδέχθηκε οργανωμένες σχολικές επισκέψεις.',en:'Two days of guided tours, iSandbox workshops and a virtual journey into karst landscapes — from caves to climate change. On the second day the museum welcomed organised school visits.'},
+      body:[{el:'Διήμερο με ξεναγήσεις, δραστηριότητες στο iSandbox και εικονική περιήγηση στην καρστική γεωμορφολογία, από τα σπήλαια ώς την κλιματική αλλαγή. Τη δεύτερη ημέρα το μουσείο υποδέχθηκε οργανωμένες σχολικές επισκέψεις.',en:'Two days of guided tours, iSandbox activities and a virtual journey into karst landscapes, from caves to climate change. On the second day the museum welcomed organised school visits.'},
             {el:'Πρόγραμμα: ξεναγήσεις 10:00–11:00, δραστηριότητες στο iSandbox 11:00–12:00, ανάγνωση του παραμυθιού «Πού πήγε η Άνοιξη;» 12:00–12:30 και γυαλιά εικονικής πραγματικότητας 12:30–14:00.',en:'Programme: guided tours 10:00–11:00, iSandbox activities 11:00–12:00, a reading of the tale ‘Where did Spring go?’ 12:00–12:30, and virtual-reality glasses 12:30–14:00.'},
             {el:'Σχεδιασμός: Νίκη Ευελπίδου· υλοποίηση: δρ Γιάννης Σαΐτης και υπ. δρ Βίκυ Κωνσταντινίδου (ΕΚΠΑ).',en:'Designed by Niki Evelpidou; run by Dr Giannis Saitis and doctoral candidate Viky Konstantinidou (NKUA).'}],
       img:'media/poster-2026-environment-day.webp?v=339559071534', alt:{el:'Αφίσα της Παγκόσμιας Ημέρας Περιβάλλοντος 2026',en:'Poster for World Environment Day 2026'},
+      imgs:[{src:'media/photos/environment-day-2026-02.webp?v=32a4a928ee6d', cap:{el:'Ξενάγηση στον πίνακα «Ο Κύκλος των Πετρωμάτων».',en:'A guided tour at the ‘Rock Cycle’ panel.'}}],
       press:[['Naxos Times','https://naxostimes.gr/naxos/233299/pagkosmia-imera-perivallontos-geologiko-mouseio-apeiranthou/'],['Naxos Press','https://naxospress.gr/naxos-mikres-kyklades/apo-ta-spilaia-mechri-tin-klimatiki-allagi-mia-viomatiki-giorti-gnosis-stin-apeirantho/']] },
     'imd-2026': { date:{el:'17 – 18 Μαΐου 2026',en:'17–18 May 2026'}, title:{el:'Διεθνής Ημέρα Μουσείων',en:'International Museum Day'},
       body:[{el:'Κυριακή 15:00–19:30 και Δευτέρα 10:00–18:00: εικονική περιήγηση στα σμυριδωρυχεία, iSandbox και αφηγήσεις για τη γεωλογία της Νάξου.',en:'Sunday 15:00–19:30 and Monday 10:00–18:00: a virtual tour of the emery mines, the iSandbox, and storytelling on the geology of Naxos.'},
             {el:'Το παραμύθι της Νίκης Ευελπίδου «Πού πήγε η Άνοιξη;» παρουσιάστηκε σε θεατρική αφήγηση, σε σκηνοθεσία Γεωργίας Παρασκευά. Υλοποίηση: Ελένη Αχμακίδου και Νένα Παραμυθιώτη (ΕΚΠΑ).',en:'Niki Evelpidou’s tale ‘Where did Spring go?’ was presented as a staged telling, directed by Georgia Paraskeva. Run by Eleni Achmakidou and Nena Paramythioti (NKUA).'}],
       press:[['Naxos Times','https://naxostimes.gr/naxos/231944/diimero-draseon-sto-geologiko-mouseio-apeiranthou/'],['Naxos Times (πρόγραμμα)','https://naxostimes.gr/naxos/231948/geologiko-mouseio-aperathou-draseis-2026/']] },
     'lagoon-2025': { date:{el:'14 Δεκεμβρίου 2025',en:'14 December 2025'}, title:{el:'«Μυστικά της Λαγκούνας»',en:'‘Secrets of the Lagoon’'},
-      body:[{el:'Διαδραστικό παιχνίδι εξερεύνησης για όλες τις ηλικίες στη λιμνοθάλασσα της Νάξου, σχεδιασμένο από το μουσείο και το Τμήμα Γεωλογίας και Γεωπεριβάλλοντος του ΕΚΠΑ — η γεωλογία του νησιού έξω από τις αίθουσες.',en:'An interactive exploration game for all ages at the Naxos lagoon, designed by the museum and NKUA’s Department of Geology and Geoenvironment — the island’s geology beyond the museum walls.'}],
+      body:[{el:'Διαδραστικό παιχνίδι εξερεύνησης για όλες τις ηλικίες στη λιμνοθάλασσα της Νάξου, σχεδιασμένο από το μουσείο και το Τμήμα Γεωλογίας και Γεωπεριβάλλοντος του ΕΚΠΑ.',en:'An interactive exploration game for all ages at the Naxos lagoon, designed by the museum and NKUA’s Department of Geology and Geoenvironment.'}],
       press:[['Naxos Times','https://naxostimes.gr/naxos/218899/mystika-lagkounas-naxos-ekpa-geo-mouseio-ekpaideutiki-drasi/'],['Cyclades24','https://cyclades24.gr/2025/12/mystika-tis-lagkounas-diadrastiki-exerevnisi-gia-oles-tis-ilikies-apo-to-geologiko-mouseio-apeiranthou-kai-to-ekpa-sti-naxo/']] },
     'env-2025': { date:{el:'4 – 5 Ιουνίου 2025',en:'4–5 June 2025'}, title:{el:'Παγκόσμια Ημέρα Περιβάλλοντος',en:'World Environment Day'},
       body:[{el:'Εργαστήρια στην αμμοδόχο («Ανάγλυφο και Δυναμικά Τοπία», «Ζωντανό Τοπίο!»), κατασκευή απολιθωμάτων και αφηγήσεις από τα περιβαλλοντικά παραμύθια της Νίκης Ευελπίδου «Το Ταξίδι της Σταγόνας» και «Πού πήγε η Άνοιξη;».',en:'Sandbox workshops (‘Relief and Dynamic Landscapes’, ‘Living Landscape!’), fossil-making, and storytelling from Niki Evelpidou’s environmental tales ‘The Journey of the Droplet’ and ‘Where did Spring go?’.'},
@@ -1292,6 +1334,7 @@
     'imd-2025': { date:{el:'18 Μαΐου 2025',en:'18 May 2025'}, title:{el:'Διεθνής Ημέρα Μουσείων',en:'International Museum Day'},
       body:[{el:'Πρώτη δημόσια παρουσίαση της διαδραστικής αμμοδόχου. Εργαστήρι γλυπτικής σε μάρμαρο με τον Νίκο Βερύκοκκο, εικαστικό εργαστήρι με την Αγγελική Θεοφίλου και εικονική επίσκεψη στα σμυριδωρυχεία με τα γυαλιά VR της ΕΑΓΜΕ.',en:'First public demonstration of the interactive sandbox. A marble-carving workshop with Nikos Verykokkos, an art workshop with Angeliki Theofilou, and a virtual visit to the emery mines with EAGME’s VR glasses.'},
             {el:'Υλοποίηση: Άννα Δάκου-Χασιώτη και Παναγιώτης Σελλής (ΕΚΠΑ).',en:'Run by Anna Dakou-Chasioti and Panagiotis Sellis (NKUA).'}],
+      img:'media/photos/museum-day-2025-01.webp?v=ecfc8cdb29e7', alt:{el:'Παιδιά διαμορφώνουν το ανάγλυφο στη διαδραστική αμμοδόχο',en:'Children shaping the terrain in the interactive sandbox'},
       press:[['Naxos Times','https://naxostimes.gr/naxos/197217/tin-diethni-imera-moyseion-2025-anoigoyn-oi-pyles-koino-ta/'],['Cyclades24 (pics/vid)','https://cyclades24.gr/2025/05/naxos-xenagisi-sto-laografiko-mouseio-aperathou-kai-epideixi-tou-sandbox-sto-geologiko-mouseio-pics-vid/']] },
     'isandbox-2025': { date:{el:'14 Μαΐου 2025',en:'14 May 2025'}, title:{el:'Το iSandbox έρχεται στο μουσείο',en:'The iSandbox arrives at the museum'},
       body:[{el:'Το μουσείο απέκτησε διαδραστική αμμοδόχο επαυξημένης πραγματικότητας, με χρηματοδότηση του Υπουργείου Πολιτισμού («Μουσεία Νεότερου Πολιτισμού»).',en:'The museum acquired an augmented-reality interactive sandbox, funded by the Ministry of Culture’s modern-culture museums programme.'},
@@ -1317,7 +1360,7 @@
       body:[{el:'Διεθνής εκπαιδευτική δράση του ΕΚΠΑ με πενήντα περίπου γεωεπιστήμονες από ευρωπαϊκά και αμερικανικά πανεπιστήμια· περιλάμβανε ανοιχτές δράσεις για το κοινό και προετοίμασε το έδαφος για το καλοκαιρινό πρόγραμμα του μουσείου.',en:'An international NKUA training programme with some fifty geoscientists from European and American universities; it included open public sessions and set the stage for the museum’s summer programme.'}],
       press:[['Naxos Times','https://naxostimes.gr/perivallon/138966/ekpa-ekpaideytiki-drasi-sti-naxo-tis-geomorfologikes-allilepidraseis-tis-paraktias/']] },
     'reopening-2023': { date:{el:'17 – 18 Μαΐου 2023',en:'17–18 May 2023'}, title:{el:'Η επαναλειτουργία του μουσείου',en:'The museum reopens'},
-      body:[{el:'Το ανακαινισμένο μουσείο άνοιξε τις πύλες του τη Διεθνή Ημέρα Μουσείων — Τετάρτη 18:00–21:00 και Πέμπτη 09:00–21:00 — με «ζωντανό παιχνίδι γνώσης» για τους πρώτους επισκέπτες.',en:'The renovated museum opened its doors on International Museum Day — Wednesday 18:00–21:00 and Thursday 09:00–21:00 — with a live knowledge game for its first visitors.'},
+      body:[{el:'Το ανακαινισμένο μουσείο άνοιξε τις πύλες του τη Διεθνή Ημέρα Μουσείων (Τετάρτη 18:00–21:00 και Πέμπτη 09:00–21:00), με «ζωντανό παιχνίδι γνώσης» για τους πρώτους επισκέπτες.',en:'The renovated museum opened its doors on International Museum Day (Wednesday 18:00–21:00 and Thursday 09:00–21:00), with a live knowledge game for its first visitors.'},
             {el:'Σχεδιασμός: Νίκη Ευελπίδου· υλοποίηση: Ε. Ακμακίδου και Η. Κωνσταντόπουλος· με τη στήριξη της ΕΑΓΜΕ.',en:'Designed by Niki Evelpidou; implemented by E. Akmakidou and I. Konstantopoulos; with the support of EAGME.'}],
       press:[['Naxos Press','https://naxospress.gr/politismos/apeiranthos-anavathmismeno-anoigei-tis-pyles-toy-to-geologiko-moyseio/'],['Naxos Times','https://naxostimes.gr/politismos/135834/geologiko-moyseio-apeiranthoy-anoigei-tis-portes-koino-tin-pagkosmia-imera/'],['Facebook','https://www.facebook.com/evelpidou.niki/posts/pfbid02uuxPnykCrH87QnDK5uevFGT2NxeUGmaydzuG7bkc95NUkU5QuVmuFqQR7jcP3XNrl']] },
     'prospects-2023': { date:{el:'14 Ιανουαρίου 2023',en:'14 January 2023'}, title:{el:'«Νέες προοπτικές για το Γεωλογικό Μουσείο»',en:'‘New prospects for the Geological Museum’'},
@@ -1340,6 +1383,11 @@
       html += '<figure><img src="' + im.src + '" alt="' + im.cap[LANG] + '" loading="lazy">' +
               '<figcaption class="evd-cap" data-el="' + im.cap.el + '" data-en="' + im.cap.en + '">' + im.cap[LANG] + '</figcaption></figure>';
     });
+    if (d.site){
+      html += '<div class="press"><p class="plabel" data-el="ΙΣΤΟΣΕΛΙΔΑ" data-en="WEBSITE">' +
+        (LANG === 'el' ? 'ΙΣΤΟΣΕΛΙΔΑ' : 'WEBSITE') + '</p>' +
+        '<a href="' + d.site[1] + '" target="_blank" rel="noopener">' + d.site[0] + '</a></div>';
+    }
     if (d.press && d.press.length){
       html += '<div class="press"><p class="plabel" data-el="ΣΤΟΝ ΤΥΠΟ" data-en="IN THE PRESS">' +
         (LANG === 'el' ? 'ΣΤΟΝ ΤΥΠΟ' : 'IN THE PRESS') + '</p>';
@@ -1459,7 +1507,7 @@
         counter.textContent = p.count.toLocaleString(LANG === 'el' ? 'el-GR' : 'en');
         if(!counted){ try{ sessionStorage.setItem(key, 'yes'); }catch(e){} }
       })
-      .catch(function(){ counter.textContent = '—'; });
+      .catch(function(){ counter.textContent = '…'; });
   })();
 })();
 </script>
