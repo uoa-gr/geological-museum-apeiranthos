@@ -565,7 +565,7 @@
     </div>
   </header>
 
-  <section class="archive-group">
+  <section class="archive-group" id="spaces" style="scroll-margin-top:90px">
     <h2 data-el="Το Μουσείο και οι εκθεσιακοί χώροι" data-en="The Museum and exhibition spaces">Το Μουσείο και οι εκθεσιακοί χώροι</h2>
     <div class="archive-grid">
       <button type="button" class="gal-open archive-photo" aria-label="Άνοιγμα φωτογραφίας χώρου 1" data-el-label="Άνοιγμα φωτογραφίας χώρου 1" data-en-label="Open museum space photo 1">
@@ -589,7 +589,7 @@
     </div>
   </section>
 
-  <section class="archive-group">
+  <section class="archive-group" id="collection" style="scroll-margin-top:90px">
     <h2 data-el="Η συλλογή" data-en="The collection">Η συλλογή</h2>
     <div class="archive-grid">
       <button type="button" class="gal-open archive-photo" aria-label="Άνοιγμα φωτογραφίας συλλογής 1" data-el-label="Άνοιγμα φωτογραφίας συλλογής 1" data-en-label="Open collection photo 1">
@@ -631,7 +631,7 @@
     </div>
   </section>
 
-  <section class="archive-group">
+  <section class="archive-group" id="interactive" style="scroll-margin-top:90px">
     <h2 data-el="Διαδραστικά συστήματα" data-en="Interactive systems">Διαδραστικά συστήματα</h2>
     <div class="archive-grid">
       <button type="button" class="gal-open archive-photo" aria-label="Άνοιγμα φωτογραφίας διαδραστικού συστήματος 1" data-el-label="Άνοιγμα φωτογραφίας διαδραστικού συστήματος 1" data-en-label="Open interactive system photo 1">
@@ -1006,8 +1006,8 @@
   <div class="ev-list" style="padding-bottom:130px">
     <article class="ev">
       <span class="date">1966</span>
-      <div><p data-el="Ο Σύλλογος «Φίλοι της Βιβλιοθήκης Νίκου Γλέζου», με εισήγηση του Μανώλη Γλέζου, αποφασίζει την ίδρυση του Απεραθίτικου Γεωλογικού Μουσείου στη μνήμη του Πέτρου Πρωτοπαπαδάκη. Το Μουσείο στεγάζεται σε αίθουσα της Βιβλιοθήκης Νίκου Ν. Γλέζου και τίθεται υπό την επιστημονική εποπτεία του Ινστιτούτου Γεωλογίας και Ερευνών Υπεδάφους (Ι.Γ.Ε.Υ.)."
-              data-en="The “Friends of the Nikos Glezos Library” Association, on the proposal of Manolis Glezos, decides to found the Apeiranthos Geological Museum in memory of Petros Protopapadakis. The Museum is housed in a room of the Nikos N. Glezos Library and is placed under the scientific supervision of the Institute for Geology and Subsurface Research (IGSR).">Ο Σύλλογος «Φίλοι της Βιβλιοθήκης Νίκου Γλέζου», με εισήγηση του Μανώλη Γλέζου, αποφασίζει την ίδρυση του Απεραθίτικου Γεωλογικού Μουσείου στη μνήμη του Πέτρου Πρωτοπαπαδάκη. Το Μουσείο στεγάζεται σε αίθουσα της Βιβλιοθήκης Νίκου Ν. Γλέζου και τίθεται υπό την επιστημονική εποπτεία του Ινστιτούτου Γεωλογίας και Ερευνών Υπεδάφους (Ι.Γ.Ε.Υ.).</p></div>
+      <div><p data-el="Ο Σύλλογος «Φίλοι της Βιβλιοθήκης Νίκου Γλέζου», με εισήγηση του Μανώλη Γλέζου, αποφασίζει την ίδρυση του Απεραθίτικου Γεωλογικού Μουσείου στη μνήμη του Πέτρου Πρωτοπαπαδάκη. Το Μουσείο στεγάζεται σε αίθουσα της Βιβλιοθήκης Νίκου Ν. Γλέζου και τίθεται υπό την επιστημονική εποπτεία του Ινστιτούτου Γεωλογίας και Ερευνών Υπεδάφους (Ι.Γ.Ε.ΥΠ.)."
+              data-en="The “Friends of the Nikos Glezos Library” Association, on the proposal of Manolis Glezos, decides to found the Apeiranthos Geological Museum in memory of Petros Protopapadakis. The Museum is housed in a room of the Nikos N. Glezos Library and is placed under the scientific supervision of the Institute for Geology and Subsurface Research (IGSR).">Ο Σύλλογος «Φίλοι της Βιβλιοθήκης Νίκου Γλέζου», με εισήγηση του Μανώλη Γλέζου, αποφασίζει την ίδρυση του Απεραθίτικου Γεωλογικού Μουσείου στη μνήμη του Πέτρου Πρωτοπαπαδάκη. Το Μουσείο στεγάζεται σε αίθουσα της Βιβλιοθήκης Νίκου Ν. Γλέζου και τίθεται υπό την επιστημονική εποπτεία του Ινστιτούτου Γεωλογίας και Ερευνών Υπεδάφους (Ι.Γ.Ε.ΥΠ.).</p></div>
     </article>
     <article class="ev">
       <span class="date">1967</span>
@@ -1110,7 +1110,7 @@
   function route(){
     var h = location.hash.replace(/^#/, '') || '/';
     var evId = null, name = 'home';
-    if (h === '/gallery') name = 'gallery';
+    if (h === '/gallery' || h === '/gallery/collection' || h === '/gallery/spaces' || h === '/gallery/interactive') name = 'gallery';
     else if (h === '/history') name = 'history';
     else if (h === '/events') name = 'events';
     else if (h.indexOf('/events/') === 0){ name = 'events'; evId = h.slice(8); }
@@ -1131,6 +1131,8 @@
     });
     if (h === '/visit'){
       document.getElementById('visit').scrollIntoView({behavior: reduced ? 'auto' : 'smooth'});
+    } else if (h === '/gallery/collection' || h === '/gallery/spaces' || h === '/gallery/interactive'){
+      document.getElementById(h.slice(9)).scrollIntoView({behavior: reduced ? 'auto' : 'smooth'});
     } else {
       window.scrollTo(0, 0);
     }
