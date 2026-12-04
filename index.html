@@ -179,6 +179,8 @@
     align-self:stretch; display:flex; align-items:center}
   .visit dd{font-size:17px}
   .visit .fine{margin-top:26px; font-size:13.5px; color:var(--stone)}
+  .visit dd .season{display:block; margin-bottom:6px; font-size:13.5px; letter-spacing:.06em; color:var(--stone)}
+  .visit dd .note{display:block; margin-top:8px; font-size:13.5px; color:var(--stone)}
   footer{padding:40px 32px 44px; border-top:1px solid var(--hair)}
   .foot-top{max-width:1080px; margin:0 auto; display:flex; align-items:center;
     justify-content:space-between; gap:24px 32px; flex-wrap:wrap}
@@ -435,7 +437,7 @@
       <div class="slide"><img data-src="media/thumb/photos/naxos-emery-mines-cableway.webp?v=12887c385b3c" data-srcset="media/thumb/photos/naxos-emery-mines-cableway.webp?v=12887c385b3c 800w, media/photos/naxos-emery-mines-cableway.webp?v=b36df1a75863 1600w" data-sizes="100vw" width="1600" height="1200" alt=""></div>
     </div>
     <div class="hero-text">
-      <p class="eyebrow" data-el="ΑΠΕΙΡΑΝΘΟΣ · ΝΑΞΟΣ · ΑΠΟ ΤΟ 1966" data-en="APEIRANTHOS · NAXOS · SINCE 1966">ΑΠΕΙΡΑΝΘΟΣ · ΝΑΞΟΣ · ΑΠΟ ΤΟ 1966</p>
+      <p class="eyebrow" data-el="ΑΠΕΙΡΑΝΘΟΣ · ΝΑΞΟΣ · ΑΠΟ ΤΟ 1987" data-en="APEIRANTHOS · NAXOS · SINCE 1987">ΑΠΕΙΡΑΝΘΟΣ · ΝΑΞΟΣ · ΑΠΟ ΤΟ 1987</p>
       <h1 data-el="Γεωλογικό Μουσείο Απεράθου" data-en="Geological Museum of Apeiranthos">Γεωλογικό Μουσείο Απεράθου</h1>
       <p class="sub" data-el="GEOLOGICAL MUSEUM OF APEIRANTHOS" data-en="ΓΕΩΛΟΓΙΚΟ ΜΟΥΣΕΙΟ ΑΠΕΡΑΘΟΥ">GEOLOGICAL MUSEUM OF APEIRANTHOS</p>
       <p class="director"
@@ -447,7 +449,7 @@
 
   <section class="facts fade" aria-label="Με μια ματιά">
     <div>
-      <p class="num">1966</p>
+      <p class="num">1987</p>
       <p class="lbl" data-el="ΕΤΟΣ ΙΔΡΥΣΗΣ" data-en="FOUNDED">ΕΤΟΣ ΙΔΡΥΣΗΣ</p>
     </div>
     <div>
@@ -541,16 +543,24 @@
     <h2 data-el="Επίσκεψη" data-en="Visit">Επίσκεψη</h2>
     <dl>
       <dt data-el="ΩΡΑΡΙΟ" data-en="HOURS">ΩΡΑΡΙΟ</dt>
-      <dd data-el="Τετάρτη – Κυριακή 11:00–19:00 · Δευτέρα – Τρίτη 11:00–15:00"
-          data-en="Wednesday–Sunday 11:00–19:00 · Monday–Tuesday 11:00–15:00">Τετάρτη – Κυριακή 11:00–19:00 · Δευτέρα – Τρίτη 11:00–15:00</dd>
-      <dt data-el="ΤΗΛΕΦΩΝΟ" data-en="PHONE">ΤΗΛΕΦΩΝΟ</dt>
-      <dd><a href="tel:+302285061725">+30 22850 61725</a></dd>
+      <dd>
+        <span class="season" data-el="Ιούνιος – Οκτώβριος" data-en="June – October">Ιούνιος – Οκτώβριος</span>
+        <span data-el="Τετάρτη – Κυριακή 11:00–19:00 · Δευτέρα – Τρίτη 11:00–15:00"
+              data-en="Wednesday–Sunday 11:00–19:00 · Monday–Tuesday 11:00–15:00">Τετάρτη – Κυριακή 11:00–19:00 · Δευτέρα – Τρίτη 11:00–15:00</span>
+        <span class="note" data-el="Τους υπόλοιπους μήνες οι επισκέψεις γίνονται κατόπιν συνεννόησης και ραντεβού στα τηλέφωνα 22853 60101 και 22853 60105."
+              data-en="During the other months, visits are by arrangement and appointment, on +30 22853 60101 and +30 22853 60105.">Τους υπόλοιπους μήνες οι επισκέψεις γίνονται κατόπιν συνεννόησης και ραντεβού στα τηλέφωνα 22853 60101 και 22853 60105.</span>
+      </dd>
+      <dt data-el="ΤΗΛΕΦΩΝΑ" data-en="PHONE">ΤΗΛΕΦΩΝΑ</dt>
+      <dd>
+        <a href="tel:+302285360101">+30 22853 60101</a> · <a href="tel:+302285360105">+30 22853 60105</a>
+        <span class="note" data-el="Δήμος Νάξου και Μικρών Κυκλάδων" data-en="Municipality of Naxos and Small Cyclades">Δήμος Νάξου και Μικρών Κυκλάδων</span>
+      </dd>
+      <dt>EMAIL</dt>
+      <dd><a href="mailto:geomuseum@naxos.gov.gr">geomuseum@naxos.gov.gr</a> · <a href="mailto:naxos@naxos.gov.gr">naxos@naxos.gov.gr</a></dd>
       <dt data-el="ΔΙΕΥΘΥΝΣΗ" data-en="ADDRESS">ΔΙΕΥΘΥΝΣΗ</dt>
       <dd data-el="Πολιτιστικό Κέντρο Απεράθου, Απείρανθος Νάξου"
           data-en="Apeiranthos Cultural Centre, Apeiranthos, Naxos">Πολιτιστικό Κέντρο Απεράθου, Απείρανθος Νάξου</dd>
     </dl>
-    <p class="fine" data-el="Θερινό ωράριο 2026, σε ισχύ από 6 Ιουνίου. Το Μουσείο λειτουργεί εποχικά· εκτός θερινής περιόδου, τηλεφωνήστε πριν από την επίσκεψή σας."
-       data-en="Summer opening hours 2026, in effect from 6 June. The Museum operates seasonally; outside the summer months, please call before visiting.">Θερινό ωράριο 2026, σε ισχύ από 6 Ιουνίου. Το Μουσείο λειτουργεί εποχικά· εκτός θερινής περιόδου, τηλεφωνήστε πριν από την επίσκεψή σας.</p>
   </section>
 </main>
 
@@ -740,10 +750,25 @@
         <img src="media/thumb/poster-2026-environment-day.webp?v=50acac83b357" data-full="media/poster-2026-environment-day.webp?v=339559071534" alt="" loading="lazy" decoding="async">
       </button>
       <button type="button" class="gal-open archive-photo poster-photo" aria-label="Άνοιγμα αφίσας δράσης 2" data-el-label="Άνοιγμα αφίσας δράσης 2" data-en-label="Open programme poster 2">
-        <img src="media/thumb/poster-2024-05-18-international-museum-day.webp?v=63c5089d0bad" data-full="media/poster-2024-05-18-international-museum-day.webp?v=487c513ef7bd" alt="" loading="lazy" decoding="async">
+        <img src="media/thumb/poster-2026-05-18-international-museum-day.webp?v=259efb4e8d9e" data-full="media/poster-2026-05-18-international-museum-day.webp?v=8d783a589fb7" alt="" loading="lazy" decoding="async">
       </button>
       <button type="button" class="gal-open archive-photo poster-photo" aria-label="Άνοιγμα αφίσας δράσης 3" data-el-label="Άνοιγμα αφίσας δράσης 3" data-en-label="Open programme poster 3">
+        <img src="media/thumb/poster-2026-05-17-pou-pige-i-anoixi.webp?v=7aa950796664" data-full="media/poster-2026-05-17-pou-pige-i-anoixi.webp?v=f628874a51e1" alt="" loading="lazy" decoding="async">
+      </button>
+      <button type="button" class="gal-open archive-photo poster-photo" aria-label="Άνοιγμα αφίσας δράσης 4" data-el-label="Άνοιγμα αφίσας δράσης 4" data-en-label="Open programme poster 4">
+        <img src="media/thumb/poster-2025-06-05-environment-day.webp?v=e3cd4271107e" data-full="media/poster-2025-06-05-environment-day.webp?v=91b7124739a6" alt="" loading="lazy" decoding="async">
+      </button>
+      <button type="button" class="gal-open archive-photo poster-photo" aria-label="Άνοιγμα αφίσας δράσης 5" data-el-label="Άνοιγμα αφίσας δράσης 5" data-en-label="Open programme poster 5">
+        <img src="media/thumb/poster-2025-05-18-international-museum-day.webp?v=79b219897966" data-full="media/poster-2025-05-18-international-museum-day.webp?v=7e6c6784d82b" alt="" loading="lazy" decoding="async">
+      </button>
+      <button type="button" class="gal-open archive-photo poster-photo" aria-label="Άνοιγμα αφίσας δράσης 6" data-el-label="Άνοιγμα αφίσας δράσης 6" data-en-label="Open programme poster 6">
+        <img src="media/thumb/poster-2024-05-18-international-museum-day.webp?v=63c5089d0bad" data-full="media/poster-2024-05-18-international-museum-day.webp?v=487c513ef7bd" alt="" loading="lazy" decoding="async">
+      </button>
+      <button type="button" class="gal-open archive-photo poster-photo" aria-label="Άνοιγμα αφίσας δράσης 7" data-el-label="Άνοιγμα αφίσας δράσης 7" data-en-label="Open programme poster 7">
         <img src="media/thumb/poster-2023-07-educational-program.webp?v=f35681b74d75" data-full="media/poster-2023-07-educational-program.webp?v=0701c1f24306" alt="" loading="lazy" decoding="async">
+      </button>
+      <button type="button" class="gal-open archive-photo poster-photo" aria-label="Άνοιγμα αφίσας δράσης 8" data-el-label="Άνοιγμα αφίσας δράσης 8" data-en-label="Open programme poster 8">
+        <img src="media/thumb/poster-2023-01-14-new-prospects.webp?v=69c654905972" data-full="media/poster-2023-01-14-new-prospects.webp?v=ccf7891c1e42" alt="" loading="lazy" decoding="async">
       </button>
     </div>
   </section>
@@ -977,7 +1002,7 @@
     <article class="ev">
       <span class="date" data-el="17 – 18 Μαΐου 2023" data-en="17–18 May 2023">17 – 18 Μαΐου 2023</span>
       <div>
-        <h3><a href="#/events/reopening-2023" data-el="Η επαναλειτουργία του Μουσείου" data-en="The Museum reopens">Η επαναλειτουργία του Μουσείου</a></h3>
+        <h3><a href="#/events/reopening-2023" data-el="Παρουσίαση του αναβαθμισμένου Μουσείου" data-en="Presentation of the upgraded Museum">Παρουσίαση του αναβαθμισμένου Μουσείου</a></h3>
         <p data-el="Το ανακαινισμένο Μουσείο άνοιξε τις πύλες του τη Διεθνή Ημέρα Μουσείων, με τον σχεδιασμό της ομάδας του ΕΚΠΑ."
            data-en="The renovated Museum opened its doors on International Museum Day, redesigned by the NKUA team.">Το ανακαινισμένο Μουσείο άνοιξε τις πύλες του τη Διεθνή Ημέρα Μουσείων, με τον σχεδιασμό της ομάδας του ΕΚΠΑ.</p>
       </div>
@@ -1052,6 +1077,10 @@
     <article class="ev">
       <span class="date">2024</span>
       <div><p><span data-el="Οι εικονικές περιηγήσεις επεκτείνονται σε γεωλογικά τοπία της Ελλάδας και του εξωτερικού, που διατίθενται στην πλατφόρμα " data-en="The virtual tours extend to geological landscapes of Greece and abroad, available on the ">Οι εικονικές περιηγήσεις επεκτείνονται σε γεωλογικά τοπία της Ελλάδας και του εξωτερικού, που διατίθενται στην πλατφόρμα </span><a href="https://www.geovt.eu/" target="_blank" rel="noopener" data-el="GeoVT" data-en="GeoVT">GeoVT</a><span data-el="." data-en=" platform.">.</span></p></div>
+    </article>
+    <article class="ev">
+      <span class="date">2024</span>
+      <div><p><span data-el="Με " data-en="By ">Με </span><a href="https://diavgeia.gov.gr/doc/%CE%A87%CE%98%CE%A3%CE%A9%CE%9A%CE%97-%CE%A5%CE%99%CE%96" target="_blank" rel="noopener" data-el="ομόφωνη απόφαση" data-en="unanimous decision">ομόφωνη απόφαση</a><span data-el=" του Δημοτικού Συμβουλίου Νάξου και Μικρών Κυκλάδων εγκρίνεται η πρόταση της Επιστημονικά Υπεύθυνης Νίκης Ευελπίδου για τη συνένωση του Γεωλογικού Μουσείου με το Μουσείο Φυσικής Ιστορίας Απεράθου και τη συστέγαση των δύο μουσείων στον χώρο του Γεωλογικού." data-en=" of the Municipal Council of Naxos and Small Cyclades, the proposal of Scientific Supervisor Niki Evelpidou is approved: the Geological Museum is to merge with the Natural History Museum of Apeiranthos, and the two museums are to share the Geological Museum’s premises."> του Δημοτικού Συμβουλίου Νάξου και Μικρών Κυκλάδων εγκρίνεται η πρόταση της Επιστημονικά Υπεύθυνης Νίκης Ευελπίδου για τη συνένωση του Γεωλογικού Μουσείου με το Μουσείο Φυσικής Ιστορίας Απεράθου και τη συστέγαση των δύο μουσείων στον χώρο του Γεωλογικού.</span></p></div>
     </article>
     <article class="ev">
       <span class="date">2025</span>
@@ -1417,6 +1446,8 @@
     'imd-2026': { date:{el:'17 – 18 Μαΐου 2026',en:'17–18 May 2026'}, title:{el:'Διεθνής Ημέρα Μουσείων',en:'International Museum Day'},
       body:[{el:'Κυριακή 15:00–19:30 και Δευτέρα 10:00–18:00: εικονική περιήγηση στα σμυριδωρυχεία, iSandbox και αφηγήσεις για τη γεωλογία της Νάξου.',en:'Sunday 15:00–19:30 and Monday 10:00–18:00: a virtual tour of the emery mines, the iSandbox, and storytelling on the geology of Naxos.'},
             {el:'Το παραμύθι της Νίκης Ευελπίδου «Πού πήγε η Άνοιξη;» παρουσιάστηκε σε θεατρική αφήγηση, σε σκηνοθεσία Γεωργίας Παρασκευά. Υλοποίηση: Ελένη Αχμακίδου και Νένα Παραμυθιώτη (ΕΚΠΑ).',en:'Niki Evelpidou’s tale ‘Where did Spring go?’ was presented as a staged telling, directed by Georgia Paraskeva. Run by Eleni Achmakidou and Nena Paramythioti (NKUA).'}],
+      img:'media/poster-2026-05-18-international-museum-day.webp?v=8d783a589fb7', alt:{el:'Αφίσα της Διεθνούς Ημέρας Μουσείων 2026',en:'Poster for International Museum Day 2026'},
+      imgs:[{src:'media/poster-2026-05-17-pou-pige-i-anoixi.webp?v=f628874a51e1', cap:{el:'Αφίσα της δραματοποίησης του παραμυθιού «Πού πήγε η Άνοιξη;», Κυριακή 17 Μαΐου 2026.',en:'Poster for the staged telling of ‘Where did Spring go?’, Sunday 17 May 2026.'}}],
       press:[['Naxos Times','https://naxostimes.gr/naxos/231944/diimero-draseon-sto-geologiko-mouseio-apeiranthou/'],['Naxos Times (πρόγραμμα)','https://naxostimes.gr/naxos/231948/geologiko-mouseio-aperathou-draseis-2026/']] },
     'lagoon-2025': { date:{el:'14 Δεκεμβρίου 2025',en:'14 December 2025'}, title:{el:'Μυστικά της Λαγκούνας',en:'Secrets of the Lagoon'},
       body:[{el:'Διαδραστικό παιχνίδι εξερεύνησης για όλες τις ηλικίες στη λιμνοθάλασσα της Νάξου, σχεδιασμένο από το Μουσείο και το Τμήμα Γεωλογίας και Γεωπεριβάλλοντος του ΕΚΠΑ.',en:'An interactive exploration game for all ages at the Naxos lagoon, designed by the Museum and NKUA’s Department of Geology and Geoenvironment.'}],
@@ -1424,6 +1455,7 @@
     'env-2025': { date:{el:'4 – 5 Ιουνίου 2025',en:'4–5 June 2025'}, title:{el:'Παγκόσμια Ημέρα Περιβάλλοντος',en:'World Environment Day'},
       body:[{el:'Εργαστήρια στην αμμοδόχο («Ανάγλυφο και Δυναμικά Τοπία», «Ζωντανό Τοπίο!»), κατασκευή απολιθωμάτων και αφηγήσεις από τα περιβαλλοντικά παραμύθια της Νίκης Ευελπίδου «Το Ταξίδι της Σταγόνας» και «Πού πήγε η Άνοιξη;».',en:'Sandbox workshops (‘Relief and Dynamic Landscapes’, ‘Living Landscape!’), fossil-making, and storytelling from Niki Evelpidou’s environmental tales ‘The Journey of the Droplet’ and ‘Where did Spring go?’.'},
             {el:'Το Μουσείο φιλοξένησε δύο σχολεία, με τη στήριξη του προέδρου της Κοινότητας Απεράθου Νικόλαου Νανούρη. Όπως γράφτηκε τότε: «Όταν η επιστήμη γίνεται παιχνίδι, η γνώση γίνεται εμπειρία».',en:'The Museum hosted two schools, supported by Nikolaos Nanouris, president of the Apeiranthos Community. As it was put at the time: ‘When science becomes play, knowledge becomes experience.’'}],
+      img:'media/poster-2025-06-05-environment-day.webp?v=91b7124739a6', alt:{el:'Αφίσα της Παγκόσμιας Ημέρας Περιβάλλοντος 2025',en:'Poster for World Environment Day 2025'},
       imgs:[{src:'media/env2025-isandbox-children.webp?v=523410475701', cap:{el:'Παιδιά στη διαδραστική αμμοδόχο.',en:'Children at the interactive sandbox.'}},
             {src:'media/env2025-vr-headset-children.webp?v=40c29384a6e1', cap:{el:'Σχολική εκδρομή την Παγκόσμια Ημέρα Περιβάλλοντος 2025.',en:'A school trip on World Environment Day 2025.'}},
             {src:'media/env2025-tote-bag-workshop.webp?v=0dc6bcc8d9ee', cap:{el:'Εργαστήρι ζωγραφικής με γεωλογικά μοτίβα.',en:'A painting workshop with geological motifs.'}},
@@ -1433,6 +1465,7 @@
       body:[{el:'Πρώτη δημόσια παρουσίαση της διαδραστικής αμμοδόχου. Εργαστήρι γλυπτικής σε μάρμαρο με τον Νίκο Βερύκοκκο, εικαστικό εργαστήρι με την Αγγελική Θεοφίλου και εικονική επίσκεψη στα σμυριδωρυχεία με τα γυαλιά VR της ΕΑΓΜΕ.',en:'First public demonstration of the interactive sandbox. A marble-carving workshop with Nikos Verykokkos, an art workshop with Angeliki Theofilou, and a virtual visit to the emery mines with EAGME’s VR glasses.'},
             {el:'Υλοποίηση: Άννα Δάκου-Χασιώτη και Παναγιώτης Σελλής (ΕΚΠΑ).',en:'Run by Anna Dakou-Chasioti and Panagiotis Sellis (NKUA).'}],
       img:'media/photos/museum-day-2025-01.webp?v=b84c3f692083', alt:{el:'Παιδιά διαμορφώνουν το ανάγλυφο στη διαδραστική αμμοδόχο',en:'Children shaping the terrain in the interactive sandbox'},
+      imgs:[{src:'media/poster-2025-05-18-international-museum-day.webp?v=7e6c6784d82b', cap:{el:'Αφίσα με το πρόγραμμα των δράσεων στο Γεωλογικό Μουσείο.',en:'Poster with the programme of activities at the Geological Museum.'}}],
       press:[['Naxos Times','https://naxostimes.gr/naxos/197217/tin-diethni-imera-moyseion-2025-anoigoyn-oi-pyles-koino-ta/'],['Cyclades24 (pics/vid)','https://cyclades24.gr/2025/05/naxos-xenagisi-sto-laografiko-mouseio-aperathou-kai-epideixi-tou-sandbox-sto-geologiko-mouseio-pics-vid/']] },
     'isandbox-2025': { date:{el:'14 Μαΐου 2025',en:'14 May 2025'}, title:{el:'Το iSandbox έρχεται στο Μουσείο',en:'The iSandbox arrives at the Museum'},
       body:[{el:'Το Μουσείο απέκτησε διαδραστική αμμοδόχο επαυξημένης πραγματικότητας, με χρηματοδότηση του Υπουργείου Πολιτισμού («Μουσεία Νεότερου Πολιτισμού»).',en:'The Museum acquired an augmented-reality interactive sandbox, funded by the Ministry of Culture’s modern-culture museums programme.'},
@@ -1457,12 +1490,13 @@
     'coastal-2023': { date:{el:'Αρχές Ιουλίου 2023',en:'Early July 2023'}, title:{el:'Γεωμορφολογικές αλληλεπιδράσεις της παράκτιας ζώνης',en:'Geomorphological interactions of the coastal zone'},
       body:[{el:'Διεθνής εκπαιδευτική δράση του ΕΚΠΑ με πενήντα περίπου γεωεπιστήμονες από ευρωπαϊκά και αμερικανικά πανεπιστήμια· περιλάμβανε ανοιχτές δράσεις για το κοινό και προετοίμασε το έδαφος για το καλοκαιρινό πρόγραμμα του Μουσείου.',en:'An international NKUA training programme with some fifty geoscientists from European and American universities; it included open public sessions and set the stage for the Museum’s summer programme.'}],
       press:[['Naxos Times','https://naxostimes.gr/perivallon/138966/ekpa-ekpaideytiki-drasi-sti-naxo-tis-geomorfologikes-allilepidraseis-tis-paraktias/']] },
-    'reopening-2023': { date:{el:'17 – 18 Μαΐου 2023',en:'17–18 May 2023'}, title:{el:'Η επαναλειτουργία του Μουσείου',en:'The Museum reopens'},
+    'reopening-2023': { date:{el:'17 – 18 Μαΐου 2023',en:'17–18 May 2023'}, title:{el:'Παρουσίαση του αναβαθμισμένου Μουσείου',en:'Presentation of the upgraded Museum'},
       body:[{el:'Το ανακαινισμένο Μουσείο άνοιξε τις πύλες του τη Διεθνή Ημέρα Μουσείων (Τετάρτη 18:00–21:00 και Πέμπτη 09:00–21:00), με «ζωντανό παιχνίδι γνώσης» για τους πρώτους επισκέπτες.',en:'The renovated Museum opened its doors on International Museum Day (Wednesday 18:00–21:00 and Thursday 09:00–21:00), with a live knowledge game for its first visitors.'},
             {el:'Σχεδιασμός: Νίκη Ευελπίδου· υλοποίηση: Ε. Ακμακίδου και Η. Κωνσταντόπουλος· με τη στήριξη της ΕΑΓΜΕ.',en:'Designed by Niki Evelpidou; implemented by E. Akmakidou and I. Konstantopoulos; with the support of EAGME.'}],
       press:[['Naxos Press','https://naxospress.gr/politismos/apeiranthos-anavathmismeno-anoigei-tis-pyles-toy-to-geologiko-moyseio/'],['Naxos Times','https://naxostimes.gr/politismos/135834/geologiko-moyseio-apeiranthoy-anoigei-tis-portes-koino-tin-pagkosmia-imera/'],['Facebook','https://www.facebook.com/evelpidou.niki/posts/pfbid02uuxPnykCrH87QnDK5uevFGT2NxeUGmaydzuG7bkc95NUkU5QuVmuFqQR7jcP3XNrl']] },
     'prospects-2023': { date:{el:'14 Ιανουαρίου 2023',en:'14 January 2023'}, title:{el:'Νέες προοπτικές για το Γεωλογικό Μουσείο',en:'New prospects for the Geological Museum'},
       body:[{el:'Δημόσια εκδήλωση στο Πολιτιστικό Κέντρο Απεράθου· υπογράφηκε το Μνημόνιο Συνεργασίας Δήμου–ΕΑΓΜΕ για την αναβάθμιση του Μουσείου και παρουσιάστηκε το 360° ντοκιμαντέρ εικονικής πραγματικότητας για τα σμυριδωρυχεία.',en:'A public event at the Apeiranthos Cultural Centre; the Municipality–EAGME Memorandum of Cooperation for the Museum’s upgrade was signed, and the 360° virtual-reality documentary of the emery mines was presented.'}],
+      img:'media/poster-2023-01-14-new-prospects.webp?v=ccf7891c1e42', alt:{el:'Αφίσα της εκδήλωσης «Νέες προοπτικές για το Γεωλογικό Μουσείο Απειράνθου»',en:'Poster for the event ‘New prospects for the Geological Museum of Apeiranthos’'},
       press:[['Cyclades24','https://cyclades24.gr/2023/01/naxos-ypegrafi-to-symfono-synergasias-me-tin-eagme-gia-tin-anavathmisi-tou-geologikou-mouseiou-apeiranthou/'],['Naxos Times','https://naxostimes.gr/naxos/126774/ekdilosi-to-geologiko-moyseio-apeiranthoy-tis-nees-prooptikes-deite-to/']] }
   };
   function bi(tag, cls, o){
