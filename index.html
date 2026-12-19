@@ -330,6 +330,38 @@
     .ev .thumb{order:-1; margin:0 0 10px; aspect-ratio:3/2}
     .ev-year,.ev-list{padding-left:20px; padding-right:20px} .evd{padding:120px 20px 90px} }
 
+  /* event detail: programme with its posters */
+  .evp-poster{display:block; border:1px solid var(--hair); background:#fff}
+  .evp-poster img{height:auto; object-fit:contain}
+  .evp-credit{font-size:13.5px; line-height:1.6; color:var(--stone)}
+  .evp-lead{display:grid; grid-template-columns:1fr 210px; column-gap:36px; align-items:start}
+  .evp-lead > div{grid-column:1; grid-row:1}
+  .evp-lead .evp-poster{grid-column:2; grid-row:1; margin-top:8px}
+  .evp-label{margin-top:48px; padding-top:20px; border-top:1px solid var(--hair); font-size:12px; letter-spacing:.26em; color:var(--petrol)}
+  .evp-day{display:grid; grid-template-columns:1fr 210px; column-gap:36px; align-items:start; margin-top:30px}
+  .evp-day + .evp-day{margin-top:60px}
+  .evp-head{grid-column:1; grid-row:1}
+  .evp-head h2{font-size:clamp(21px,2.4vw,24px); color:var(--petrol)}
+  .evp-theme{margin-top:8px; font-family:"GFS Didot",Georgia,serif; font-size:18px; line-height:1.4}
+  .evp-hours{margin-top:8px; font-size:14.5px; font-weight:500}
+  .evp-day .evp-poster{grid-column:2; grid-row:1 / span 3; margin-top:6px}
+  .evp-list{grid-column:1; grid-row:2; margin-top:18px; border-top:1px solid var(--hair)}
+  .evp-item{display:grid; grid-template-columns:96px 1fr; column-gap:14px; padding:16px 0; border-bottom:1px solid var(--hair)}
+  .evp-time{padding-top:4px; font-size:13px; letter-spacing:.04em; color:var(--petrol); font-variant-numeric:tabular-nums; white-space:nowrap}
+  .evp-item h3{font-family:"GFS Didot",Georgia,serif; font-weight:400; font-size:19px; line-height:1.3; margin-bottom:4px}
+  .evp-item p{font-size:15px; line-height:1.55; color:#2E3438}
+  .evp-item p.evp-ages{margin-top:4px; font-size:13.5px; color:var(--stone)}
+  .evp-day > .evp-credit{grid-column:1; grid-row:3; margin-top:14px}
+  @media (max-width:640px){
+    .evp-lead{display:block}
+    .evp-lead::after{content:""; display:block; clear:both}
+    .evp-lead .evp-poster{float:right; width:104px; margin:6px 0 8px 16px}
+    .evp-day{grid-template-columns:1fr 104px; column-gap:16px}
+    .evp-day .evp-poster{grid-row:1; margin-top:4px}
+    .evp-list,.evp-day > .evp-credit{grid-column:1 / -1}
+    .evp-item{grid-template-columns:86px 1fr; column-gap:10px}
+  }
+
   /* ---------- specimen band (dark) ---------- */
   .specimen{background:var(--dark); color:var(--dark-ink); padding:0 0 96px}
   .specimen figure{height:min(72vh,760px); overflow:hidden; margin:0; background:#000}
@@ -821,6 +853,19 @@
     </div>
     <div class="dots"></div>
   </header>
+
+  <div class="ev-year"><h2 data-el="Προσεχείς εκδηλώσεις" data-en="Upcoming events">Προσεχείς εκδηλώσεις</h2></div>
+  <div class="ev-list">
+    <article class="ev has-img">
+      <span class="date" data-el="21 – 22, 27 – 28 και 30 – 31 Δεκεμβρίου 2026" data-en="21–22, 27–28 and 30–31 December 2026">21 – 22, 27 – 28 και 30 – 31 Δεκεμβρίου 2026</span>
+      <div>
+        <h3><a href="#/events/christmas-grove-2026" data-el="Το Γεωλογικό Μουσείο Απεράθου ταξιδεύει στο Άλσος της Έλλης" data-en="The Geological Museum of Apeiranthos travels to Elli Grove">Το Γεωλογικό Μουσείο Απεράθου ταξιδεύει στο Άλσος της Έλλης</a></h3>
+        <p data-el="Στο πλαίσιο των Χριστουγεννιάτικων εκδηλώσεων του Δήμου Νάξου και Μικρών Κυκλάδων, το Γεωλογικό Μουσείο Απεράθου προσκαλεί μικρούς και μεγάλους σε ένα ξεχωριστό ταξίδι γνωριμίας με τον μαγευτικό κόσμο της Γεωλογίας, στο «Άλσος των Χριστουγέννων» (Άλσος Έλλης)."
+           data-en="As part of the Christmas events of the Municipality of Naxos and Small Cyclades, the Geological Museum of Apeiranthos invites young and old on a special journey to get to know the enchanting world of Geology, at the ‘Christmas Grove’ (Elli Grove).">Στο πλαίσιο των Χριστουγεννιάτικων εκδηλώσεων του Δήμου Νάξου και Μικρών Κυκλάδων, το Γεωλογικό Μουσείο Απεράθου προσκαλεί μικρούς και μεγάλους σε ένα ξεχωριστό ταξίδι γνωριμίας με τον μαγευτικό κόσμο της Γεωλογίας, στο «Άλσος των Χριστουγέννων» (Άλσος Έλλης).</p>
+      </div>
+      <a class="thumb" href="#/events/christmas-grove-2026" tabindex="-1" aria-hidden="true"><img src="media/thumb/poster-2026-12-christmas-grove-programme.webp?v=de64a6174a62" style="object-position:50% 0%" alt="" loading="lazy" decoding="async"></a>
+    </article>
+  </div>
 
   <div class="ev-year"><h2>2026</h2></div>
   <div class="ev-list">
@@ -1400,6 +1445,44 @@
 
   /* ---------- event detail pages ---------- */
   var DETAILS = {
+    'christmas-grove-2026': { date:{el:'21 – 22, 27 – 28 και 30 – 31 Δεκεμβρίου 2026',en:'21–22, 27–28 and 30–31 December 2026'}, title:{el:'Το Γεωλογικό Μουσείο Απεράθου ταξιδεύει στο Άλσος της Έλλης',en:'The Geological Museum of Apeiranthos travels to Elli Grove'},
+      body:[{el:'Στο πλαίσιο των Χριστουγεννιάτικων εκδηλώσεων του Δήμου Νάξου και Μικρών Κυκλάδων, το Γεωλογικό Μουσείο Απεράθου προσκαλεί μικρούς και μεγάλους σε ένα ξεχωριστό ταξίδι γνωριμίας με τον μαγευτικό κόσμο της Γεωλογίας, στο «Άλσος των Χριστουγέννων» (Άλσος Έλλης).',en:'As part of the Christmas events of the Municipality of Naxos and Small Cyclades, the Geological Museum of Apeiranthos invites young and old on a special journey to get to know the enchanting world of Geology, at the ‘Christmas Grove’ (Elli Grove).'},
+            {el:'Μέσα από ευχάριστες εκπαιδευτικές δραστηριότητες, οι επισκέπτες θα έχουν την ευκαιρία να γνωρίσουν την ιστορία της Γης, από τους δεινοσαύρους μέχρι τα ηφαίστεια, αλλά και να κατανοήσουν πώς οι γεωλογικές διεργασίες συνέβαλαν στη διαμόρφωση του μοναδικού τοπίου της Νάξου και του ευρύτερου Αιγαίου.',en:'Through enjoyable educational activities, visitors will have the opportunity to get to know the history of the Earth, from the dinosaurs to the volcanoes, and also to understand how geological processes contributed to the shaping of the unique landscape of Naxos and the wider Aegean.'}],
+      credit:{el:'Σχεδιασμός και Επιστημονική Ευθύνη: Νίκη Ευελπίδου, Καθηγήτρια, Τμήμα Γεωλογίας και Γεωπεριβάλλοντος, ΕΚΠΑ',en:'Design and Scientific Responsibility: Niki Evelpidou, Professor, Department of Geology and Geoenvironment, NKUA'},
+      poster:{src:'media/poster-2026-12-christmas-grove-programme.webp?v=759ce9878843', w:640, h:960, alt:{el:'Αφίσα δράσης: Πρόγραμμα Δραστηριοτήτων',en:'Programme poster: Programme of Activities'}},
+      progLabel:{el:'ΠΡΟΓΡΑΜΜΑ ΔΡΑΣΤΗΡΙΟΤΗΤΩΝ',en:'PROGRAMME OF ACTIVITIES'},
+      prog:[
+        { day:{el:'Δευτέρα 21 – Τρίτη 22 Δεκεμβρίου',en:'Monday 21 – Tuesday 22 December'},
+          theme:{el:'Η Γη μέσα κι έξω, με σχήματα και χρώματα!',en:'The Earth inside and out, with shapes and colours!'},
+          hours:{el:'Από τις 16:00–20:45 (Ομάδα Α΄)',en:'From 16:00 to 20:45 (Group A)'},
+          by:{el:'Υλοποίηση: Αναστασία Βρακά, Θάνος Κουρής, Στέλιος Παπαχριστοδούλου',en:'Implementation: Anastasia Vraka, Thanos Kouris, Stelios Papachristodoulou'},
+          poster:{src:'media/poster-2026-12-21-christmas-grove.webp?v=a8ecbb500e86', w:546, h:960, alt:{el:'Αφίσα δράσης: Δευτέρα 21 και Τρίτη 22 Δεκεμβρίου 2026',en:'Programme poster: Monday 21 and Tuesday 22 December 2026'}},
+          items:[
+            {t:'16:00–17:00', h:{el:'Ζωγραφίζουμε τη δική μας τσάντα',en:'We paint our own bag'}, p:{el:'Στολίζουμε την τσάντα μας με γεωλογικά σχέδια και χρώματα.',en:'We decorate our bag with geological designs and colours.'}, a:{el:'Ηλικίες 4–15 ετών',en:'Ages 4–15'}},
+            {t:'17:15–18:30', h:{el:'Χριστουγεννιάτικες δημιουργίες με stencil',en:'Christmas creations with stencils'}, p:{el:'Με στένσιλ και χρώματα φτιάχνουμε γεωλογικές χειροτεχνίες.',en:'With stencils and colours we make geological crafts.'}, a:{el:'Ηλικίες 5–12 ετών',en:'Ages 5–12'}},
+            {t:'18:45–19:45', h:{el:'Ταξίδι στο εσωτερικό της Γης – Κατασκευάζουμε τον δικό μας πλανήτη!',en:'Journey to the interior of the Earth – We build our own planet!'}, p:{el:'Κόβουμε τη Γη από πλαστελίνη στη μέση και ανακαλύπτουμε τα στρώματά της.',en:'We cut the Earth made of plasticine in half and discover its layers.'}, a:{el:'Ηλικίες 6–12 ετών',en:'Ages 6–12'}},
+            {t:'20:00–20:45', h:{el:'Διαβάζουμε ιστορίες της Γης με ζεστή σοκολάτα',en:'We read stories of the Earth with hot chocolate'}, p:{el:'Ο Άγιος Βασίλης μάς διαβάζει παραμύθια για τη Γη και το περιβάλλον.',en:'Santa Claus reads us tales about the Earth and the environment.'}, a:{el:'Ηλικίες 3–12 ετών',en:'Ages 3–12'}}] },
+        { day:{el:'Κυριακή 27 – Δευτέρα 28 Δεκεμβρίου',en:'Sunday 27 – Monday 28 December'},
+          theme:{el:'Ιστορίες γραμμένες στην πέτρα!',en:'Stories written in stone!'},
+          hours:{el:'Από τις 11:00–19:00 (Ομάδα Β΄)',en:'From 11:00 to 19:00 (Group B)'},
+          by:{el:'Υλοποίηση: Κωνσταντίνα Καπετανάκη, Αγγελική Κουναδίνη, Ευσταθία Ραυτοπούλου',en:'Implementation: Konstantina Kapetanaki, Angeliki Kounadini, Efstathia Raftopoulou'},
+          poster:{src:'media/poster-2026-12-27-christmas-grove.webp?v=68e58b80ebfe', w:546, h:960, alt:{el:'Αφίσα δράσης: Κυριακή 27 και Δευτέρα 28 Δεκεμβρίου 2026',en:'Programme poster: Sunday 27 and Monday 28 December 2026'}},
+          items:[
+            {t:'11:00–12:30', h:{el:'Οι πέτρες των Χριστουγέννων',en:'The stones of Christmas'}, p:{el:'Ζωγραφίζουμε σε βότσαλα κρυστάλλους, απολιθώματα και γιορτινά σχέδια.',en:'We paint crystals, fossils and festive designs on pebbles.'}, a:{el:'Ηλικίες 4–13 ετών',en:'Ages 4–13'}},
+            {t:'12:45–13:45', h:{el:'Τα μυστικά των στρωμάτων της Γης',en:'The secrets of the layers of the Earth'}, p:{el:'Σε διάφανα δοχεία φτιάχνουμε στρώσεις από άμμο, χαλίκια και χώμα.',en:'In transparent containers we make layers of sand, gravel and soil.'}, a:{el:'Ηλικίες 5–13 ετών',en:'Ages 5–13'}},
+            {t:'17:00–18:00', h:{el:'Το αποτύπωμα του χρόνου',en:'The imprint of time'}, p:{el:'Πιέζουμε φύλλα και κοχύλια σε πηλό και παρατηρούμε τα ίχνη τους.',en:'We press leaves and shells into clay and observe their traces.'}, a:{el:'Ηλικίες 6–13 ετών',en:'Ages 6–13'}},
+            {t:'18:15–19:00', h:{el:'Διαβάζουμε ιστορίες της Γης με ζεστή σοκολάτα',en:'We read stories of the Earth with hot chocolate'}, p:{el:'Ο Άγιος Βασίλης μάς διαβάζει παραμύθια για τη Γη και το περιβάλλον.',en:'Santa Claus reads us tales about the Earth and the environment.'}, a:{el:'Ηλικίες 3–12 ετών',en:'Ages 3–12'}}] },
+        { day:{el:'Τετάρτη 30 – Πέμπτη 31 Δεκεμβρίου',en:'Wednesday 30 – Thursday 31 December'},
+          theme:{el:'Ηφαίστεια και υφές της φύσης!',en:'Volcanoes and textures of nature!'},
+          hours:{el:'Από τις 11:00–19:00 (Ομάδα Γ΄)',en:'From 11:00 to 19:00 (Group C)'},
+          by:{el:'Υλοποίηση: Χριστίνα Βογιατζή, Αντώνης Ζουλιανίτης',en:'Implementation: Christina Vogiatzi, Antonis Zoulianitis'},
+          poster:{src:'media/poster-2026-12-30-christmas-grove.webp?v=fd388841a871', w:546, h:960, alt:{el:'Αφίσα δράσης: Τετάρτη 30 και Πέμπτη 31 Δεκεμβρίου 2026',en:'Programme poster: Wednesday 30 and Thursday 31 December 2026'}},
+          items:[
+            {t:'11:00–12:30', h:{el:'Ζωγραφίζουμε τη δική μας τσάντα',en:'We paint our own bag'}, p:{el:'Στολίζουμε την τσάντα μας με γεωλογικά σχέδια και χρώματα.',en:'We decorate our bag with geological designs and colours.'}, a:{el:'Ηλικίες 4–15 ετών',en:'Ages 4–15'}},
+            {t:'12:45–13:45', h:{el:'Ηφαίστεια εν δράσει!',en:'Volcanoes in action!'}, p:{el:'Φτιάχνουμε ένα μικρό ηφαίστειο και προσομοιώνουμε την έκρηξή του.',en:'We make a small volcano and simulate its eruption.'}, a:{el:'Ηλικίες 6–14 ετών',en:'Ages 6–14'}},
+            {t:'17:00–18:00', h:{el:'Οι υφές της φύσης',en:'The textures of nature'}, p:{el:'Με χαρτί και μπογιές αποτυπώνουμε τις υφές φύλλων και φλοιών.',en:'With paper and paints we capture the textures of leaves and bark.'}, a:{el:'Ηλικίες 5–14 ετών',en:'Ages 5–14'}},
+            {t:'18:15–19:00', h:{el:'Διαβάζουμε ιστορίες της Γης με ζεστή σοκολάτα',en:'We read stories of the Earth with hot chocolate'}, p:{el:'Ο Άγιος Βασίλης μάς διαβάζει παραμύθια για τη Γη και το περιβάλλον.',en:'Santa Claus reads us tales about the Earth and the environment.'}, a:{el:'Ηλικίες 3–12 ετών',en:'Ages 3–12'}}] }
+      ] },
     'kdap-2026': { date:{el:'Μάιος 2026',en:'May 2026'}, title:{el:'Δράση με το ΚΔΑΠ-ΜΕΑ Νάξου',en:'Activity with KDAP-MEA Naxos'},
       body:[{el:'Διαβάστηκε το παραμύθι «Πού πήγε η Άνοιξη;» και στη συνέχεια παρουσιάστηκε ένα απλό πείραμα για την άνοδο της στάθμης της θάλασσας, μέσα από το οποίο οι συμμετέχοντες παρατήρησαν πώς η κλιματική αλλαγή μπορεί να επηρεάσει τις παράκτιες περιοχές.',en:'The tale ‘Where did Spring go?’ was read, followed by a simple experiment on sea-level rise, through which the participants observed how climate change can affect coastal areas.'}] },
     'christmas-2025': { date:{el:'Δεκέμβριος 2025',en:'December 2025'}, title:{el:'Χριστουγεννιάτικες Γεω-Δραστηριότητες για Παιδιά',en:'Christmas geo-activities for children'},
@@ -1503,18 +1586,38 @@
     return '<' + tag + (cls ? ' class="' + cls + '"' : '') +
       ' data-el="' + o.el + '" data-en="' + o.en + '">' + o[LANG] + '</' + tag + '>';
   }
+  function evPoster(p){
+    return '<a class="evp-poster" href="' + p.src + '" target="_blank" rel="noopener">' +
+      '<img src="' + p.src + '" width="' + p.w + '" height="' + p.h + '" alt="' + p.alt[LANG] +
+      '" data-el-alt="' + p.alt.el + '" data-en-alt="' + p.alt.en + '" loading="lazy" decoding="async"></a>';
+  }
   function renderDetail(id){
     var d = DETAILS[id];
     var html = '<a class="back" href="#/events" data-el="← Όλες οι εκδηλώσεις" data-en="← All events">' +
       (LANG === 'el' ? '← Όλες οι εκδηλώσεις' : '← All events') + '</a>';
     html += bi('p', 'date', d.date);
     html += bi('h1', '', d.title);
-    d.body.forEach(function(p){ html += bi('p', 'body', p); });
+    var lead = '';
+    d.body.forEach(function(p){ lead += bi('p', 'body', p); });
+    if (d.credit) lead += bi('p', 'evp-credit', d.credit);
+    html += d.poster ? '<div class="evp-lead">' + evPoster(d.poster) + '<div>' + lead + '</div></div>' : lead;
     if (d.img) html += '<figure><img src="' + d.img + '" alt="' + (d.alt ? d.alt[LANG] : '') + '" loading="lazy"></figure>';
     if (d.imgs) d.imgs.forEach(function(im){
       html += '<figure><img src="' + im.src + '" alt="' + im.cap[LANG] + '" loading="lazy">' +
               '<figcaption class="evd-cap" data-el="' + im.cap.el + '" data-en="' + im.cap.en + '">' + im.cap[LANG] + '</figcaption></figure>';
     });
+    if (d.prog){
+      html += bi('p', 'evp-label', d.progLabel);
+      d.prog.forEach(function(g){
+        html += '<section class="evp-day"><div class="evp-head">' + bi('h2', '', g.day) + bi('p', 'evp-theme', g.theme) +
+          bi('p', 'evp-hours', g.hours) + '</div>' + evPoster(g.poster) + '<div class="evp-list">';
+        g.items.forEach(function(it){
+          html += '<div class="evp-item"><span class="evp-time">' + it.t + '</span><div>' + bi('h3', '', it.h) +
+            bi('p', '', it.p) + bi('p', 'evp-ages', it.a) + '</div></div>';
+        });
+        html += '</div>' + bi('p', 'evp-credit', g.by) + '</section>';
+      });
+    }
     if (d.site){
       html += '<div class="press"><p class="plabel" data-el="ΙΣΤΟΣΕΛΙΔΑ" data-en="WEBSITE">' +
         (LANG === 'el' ? 'ΙΣΤΟΣΕΛΙΔΑ' : 'WEBSITE') + '</p>' +
